@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #27F59C;  /* INICIA CLARO */
+    color: black;
+}
+
+header {
+    background-color: #27F5CF;
+    text-align: center;
+    padding: 15px;
+    color: white;
+}
+
+.container {
+    display: flex;
+    padding: 20px;
+    gap: 20px;
+}
+
+.formulario {
+    width: 35%;
+    background-color: #27ADF5;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.formulario input,
+.formulario textarea,
+.formulario button {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #000000;
+}
+
+.formulario textarea {
+    height: 60px;
+}
+
+.formulario button {
+    background-color: #FF0000;
+    color: white;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #FF0000;
+}
+
+.formulario .pdf {
+    background-color: #3CFF00;
+}
+
+.preview {
+    width: 65%;
+    background-color: white;
+    color: black;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.preview img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: auto;
+}
+
+.preview h2, .preview h3 {
+    text-align: center;
+}
+
+.preview h4 {
+    border-bottom: 2px solid #0040FF;
+    padding-bottom: 5px;
+}
+
+/* MODO OSCURO */
+.dark-mode {
+    background-color: #111;
+    color: white;
+}
+
+.dark-mode header {
+    background-color: black;
+}
+
+.dark-mode .formulario {
+    background-color: #1e1e1e;
+}
+
+.dark-mode .preview {
+    background-color: #222;
+    color: white;
+}

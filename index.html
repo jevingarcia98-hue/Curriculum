@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Para Curriculum</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Formulario Para Curriculum</h1>
+    </header>
+
+    <div class="container">
+
+        <!-- FORMULARIO -->
+        <div class="formulario">
+
+            <input type="file" id="imagen" accept="image/*">
+
+            <input type="text" id="nombre" placeholder="Nombre Completo">
+            <input type="text" id="profesion" placeholder="Profesión">
+            <input type="email" id="correo" placeholder="Correo">
+            <input type="text" id="telefono" placeholder="Teléfono">
+            <input type="text" id="direccion" placeholder="Dirección">
+
+            <textarea id="perfil" placeholder="Perfil Profesional"></textarea>
+            <textarea id="educacion" placeholder="Educación"></textarea>
+            <textarea id="experiencia" placeholder="Experiencia Laboral"></textarea>
+            <input type="text" id="habilidades" placeholder="Habilidades (separadas por coma)">
+            <input type="text" id="idiomas" placeholder="Idiomas (separados por coma)">
+
+            <!-- BOTÓN MODO OSCURO -->
+            <button onclick="modoOscuro()">🌙 Modo Oscuro</button>
+
+            <!-- BOTÓN PDF -->
+            <button onclick="descargarPDF()" class="pdf">Descargar PDF</button>
+
+        </div>
+
+        <!-- VISTA PREVIA -->
+        <div class="preview" id="cv">
+
+            <img id="fotoPreview">
+
+            <h2 id="nombrePreview"></h2>
+            <h3 id="profesionPreview"></h3>
+            <p id="correoPreview"></p>
+<p id="telefonoPreview"></p>
+<p id="direccionPreview"></p>
+            
+
+            <h4>Perfil</h4>
+            <p id="perfilPreview"></p>
+
+            <h4>Educación</h4>
+            <p id="educacionPreview"></p>
+
+            <h4>Experiencia</h4>
+            <p id="experienciaPreview"></p>
+
+            <h4>Habilidades</h4>
+            <p id="habilidadesPreview"></p>
+
+            <h4>Idiomas</h4>
+            <p id="idiomasPreview"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
